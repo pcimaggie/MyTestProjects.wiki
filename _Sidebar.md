@@ -1,4 +1,4 @@
-***MySideBar3***
+***EBA Integration wiki***
 * [Home](https://github.com/pcimaggie/MyTestProjects/wiki)
 * [EBALite-Configuration](https://github.com/pcimaggie/MyTestProjects/wiki/EBALite-Configuration)
 * [EBALite-Implementation](https://github.com/pcimaggie/MyTestProjects/wiki/EBALite-Implementation)
